@@ -3,6 +3,9 @@
 
 A desktop-based Library Management System developed using Java Swing and MySQL. This application helps librarians efficiently manage books, students, book issuing, and book returns through a user-friendly graphical interface.
 
+## Application Preview
+
+![Library Management System Home Page](screenshots/homepage.png)
 ## Features
 
 - Add new books
