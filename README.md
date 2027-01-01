@@ -5,7 +5,11 @@ A desktop-based Library Management System developed using Java Swing and MySQL. 
 
 ## Application Preview
 
+<<<<<<< HEAD
 <img src="./screenshots/homepage.png" alt="Library Management System Home Page" width="800"/>
+=======
+![Library Management System Home Page](screenshots/homepage.png)
+>>>>>>> 54fedb9a9c92919de5558f8bfd49d0fcb7580824
 
 ## Features
 
